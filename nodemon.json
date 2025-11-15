@@ -1,0 +1,16 @@
+{
+  "watch": ["*.js", "routes/**/*.js", "models/**/*.js"],
+  "ignore": [
+    "node_modules/**",
+    ".git/**",
+    "*.log",
+    ".DS_Store",
+    "**/.DS_Store",
+    "**/Icon\r",
+    "**/.dropbox",
+    "**/.dropbox.cache",
+    "**/desktop.ini"
+  ],
+  "ext": "js,json",
+  "delay": 2000
+}
